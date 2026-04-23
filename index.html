@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+  </head>
+  <body>
+    <!-- form of input taking from user -->
+    <section>
+      <form >
+        <input id="taskName" type="text" placeholder="Enter your task" />
+      <select id="priority">
+        <option value="high">High</option>
+        <option value="medium">Medium</option>
+        <option value="low">Low</option>
+      </select>
+      <select id="status">
+        <option value="Pending">Pending</option>
+        <option value="Completed">Completed</option>
+      </select>
+      <button id="addBtn" type="button" onclick="addTask()">Add Task</button>
+      <button id="updateBtn" type="button" onclick="updateTask()">Update Task</button>
+      </form>
+
+      <!-- radio button element  -->
+      <section>
+        <p>priority</p>
+        <input type="radio" checked id="All" name="priority" value="All" />
+        <label for="high">All Priority</label>
+        <input type="radio" id="high" name="priority" value="high" />
+        <label for="high">High Priority</label>
+        <input type="radio" id="medium" name="priority" value="medium" />
+        <label for="medium">Medium Priority</label>
+        <input type="radio" id="low" name="priority" value="low" />
+        <label for="low">Low Priority</label>
+        <button type="button" onclick="applyFilter()">Apply Priority</button>
+      </section>
+
+      <!-- the render table section -->
+    </section>
+    <table id="addTable" border="1">
+      <thead>
+        <tr>
+          <td>Task ID</td>
+          <td>Task Name</td>
+          <td>Priority</td>
+          <td>Status</td>
+          <td>Actions</td>
+        </tr>
+      </thead>
+      <tbody id="addBody"></tbody>
+    </table>
+
+    <!-- the counter part  -->
+    <section>
+      <div class="statusTable">
+        <p>Total Task: <span id="totalCount">0</span></p>
+        <p>Pending: <span id="pendingCount">0</span></p>
+        <p>Completed: <span id="completedCount">0</span></p>
+        <button onclick="resetAll()">Reset All</button>
+      </div>
+    </section>
+
+    <script src="index.js"></script>
+
+  </body>
+</html>

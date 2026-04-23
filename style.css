@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #bbcdef;
+  padding: 24px;
+}
+
+/* ── Input Section ── */
+section {
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+input[type="text"] {
+  padding: 7px 11px;
+  border: 1px solid gray;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: #4f86f7;
+}
+
+select {
+  padding: 7px 11px;
+  border: 1px solid gray;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: #fff;
+}
+
+button {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#addBtn    { background: #4f86f7; color: #fff; }
+#updateBtn { background: #4f86f7; color: #fff; }
+
+/* ── Table ── */
+table {
+  width: 100%;
+   border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+thead tr { background: #4f86f7; color: #fff; }
+
+td { padding: 10px 14px; font-size: 16px; }
+
+tbody td { border-bottom: 1px solid #eee; }
+
+tbody tr:hover { background: #f0f4ff; }
+
+/* ── Status Section ── */
+.statusTable {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+.statusTable span {
+  font-weight: 700;
+  color: #4f86f7;
+}
+
+.statusTable button {
+  background: #ef4444;
+  color: #fff;
+  margin-left: auto;
+}
